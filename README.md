@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="https://cdn.investorsavenue.co.in/awards/Aman%20Tiwari_%20Code%20to%20Cloud-525a34c2.png" alt="Aman Tiwari — Code to Cloud" width="100%" />
-
-  <h1>Aman Tiwari</h1>
-  <p><strong>Full-Stack & Cloud Platform Engineer</strong> · Building Multi-Tenant Real Estate, CRM/HRMS & Data Systems</p>
+  <img src="./hero-banner.svg" alt="Aman Tiwari — Full-Stack & Cloud Platform Engineer" width="100%" />
 
   <p>
     <a href="https://investorsavenue.co.in"><img src="https://img.shields.io/badge/Live_Platform-investorsavenue.co.in-0078DB?style=for-the-badge&logo=vercel&logoColor=white" alt="Investors Avenue" /></a>
@@ -80,18 +77,32 @@ I design, ship, and operate **end-to-end production systems** — from normalize
 
 ### GitHub Analytics
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amantiwari2357&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amantiwari2357&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amantiwari2357&theme=tokyonight" alt="Profile Summary" width="100%" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amantiwari2357&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amantiwari2357&theme=tokyonight" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amantiwari2357&theme=tokyonight" alt="Most Commit Languages" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amantiwari2357&theme=tokyonight" alt="Repos per Language" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amantiwari2357&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amantiwari2357&theme=tokyonight" width="100%" alt="Profile Details" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amantiwari2357&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+</p>
 
 ---
 

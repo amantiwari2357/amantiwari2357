@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Aman Tiwari — Full-Stack &amp; Cloud Platform Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#171433" />
+    </linearGradient>
+    <radialGradient id="glowL" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#0078db" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0078db" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowR" cx="86%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowL)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowR)" />
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5" />
+
+  <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2">
+    <line x1="78" y1="90" x2="165" y2="62" />
+    <line x1="165" y1="62" x2="210" y2="140" />
+    <line x1="78" y1="90" x2="120" y2="195" />
+    <line x1="120" y1="195" x2="210" y2="140" />
+    <line x1="120" y1="195" x2="188" y2="255" />
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="78" cy="90" r="4.5" opacity="0.85" />
+    <circle cx="165" cy="62" r="3.5" opacity="0.7" />
+    <circle cx="210" cy="140" r="5" opacity="0.6" />
+    <circle cx="120" cy="195" r="4" opacity="0.75" />
+    <circle cx="188" cy="255" r="3" opacity="0.55" />
+  </g>
+
+  <g stroke="#818cf8" stroke-opacity="0.3" stroke-width="1.2">
+    <line x1="990" y1="130" x2="1065" y2="75" />
+    <line x1="1065" y1="75" x2="1125" y2="155" />
+    <line x1="990" y1="130" x2="1038" y2="225" />
+    <line x1="1038" y1="225" x2="1125" y2="155" />
+    <line x1="1038" y1="225" x2="1115" y2="255" />
+  </g>
+  <g fill="#818cf8">
+    <circle cx="990" cy="130" r="5" opacity="0.7" />
+    <circle cx="1065" cy="75" r="4" opacity="0.8" />
+    <circle cx="1125" cy="155" r="5" opacity="0.85" />
+    <circle cx="1038" cy="225" r="3.5" opacity="0.65" />
+    <circle cx="1115" cy="255" r="3.5" opacity="0.55" />
+  </g>
+
+  <rect x="492" y="54" width="216" height="30" rx="15" fill="#1e293b" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45" />
+  <circle cx="514" cy="69" r="4" fill="#22c55e" />
+  <text x="610" y="74" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6" fill="#cbd5e1">CODE TO CLOUD</text>
+
+  <text x="600" y="156" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="3" fill="#f8fafc">AMAN TIWARI</text>
+  <rect x="470" y="176" width="260" height="4" rx="2" fill="url(#accent)" />
+  <text x="600" y="216" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="2.2" fill="#93c5fd">FULL-STACK &amp; CLOUD PLATFORM ENGINEER</text>
+  <text x="600" y="256" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0.8" fill="#94a3b8">Next.js  •  TypeScript  •  Django  •  MongoDB Atlas  •  PostgreSQL  •  Docker  •  AWS</text>
+</svg>
