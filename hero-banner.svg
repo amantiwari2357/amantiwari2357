@@ -65,6 +65,6 @@
 
   <text x="600" y="156" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="3" fill="#f8fafc">AMAN TIWARI</text>
   <rect x="470" y="176" width="260" height="4" rx="2" fill="url(#accent)" />
-  <text x="600" y="216" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="2.2" fill="#93c5fd">FULL-STACK &amp; CLOUD PLATFORM ENGINEER</text>
-  <text x="600" y="256" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0.8" fill="#94a3b8">Next.js  •  TypeScript  •  Django  •  MongoDB Atlas  •  PostgreSQL  •  Docker  •  AWS</text>
+  <text x="600" y="216" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1.8" fill="#93c5fd">PROJECT MANAGER  •  FULL STACK DEVELOPER  •  AWS DEVOPS ENGINEER</text>
+  <text x="600" y="256" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.6" fill="#94a3b8">Next.js  •  React  •  TypeScript  •  Node.js  •  MongoDB  •  Redis  •  Docker  •  AWS (EC2, S3, SES, IAM)</text>
 </svg>
